@@ -7,3 +7,7 @@ Detalles técnicos
 * Desarrollado en Expo
 * Soporte para Android e IOS
 * Necesitará conexion a internet
+
+Informacion del API
+
+[https://api-docs.igdb.com/#about](https://api-docs.igdb.com/#about)
