@@ -1,7 +1,7 @@
 IGRY es una forma amigable que tenemos de buscar información de nuestros vídeo juegos favoritos.
 Brindándole al usuario una interfaz completa, agradable y sencilla de utilizar, ya sea para informarse de manera rápida acerca de algún juego o estar siempre al día con los juegos con mejor rating.
 
-![](https://i.imgur.com/xiZojxE.jpg)
+
 
 Detalles técnicos
 * Desarrollado en Expo
